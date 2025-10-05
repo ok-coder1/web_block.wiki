@@ -1,1 +1,1 @@
-test
+Welcome to the `web_block` wiki!
